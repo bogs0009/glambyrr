@@ -4,14 +4,14 @@ import { Element } from 'react-scroll';
 import { useNavigate } from 'react-router-dom';
 
 const images = [
-  { id: 1, src: '/images/portfolio/photo1.jpg', alt: 'Photo 1' },
+  { id: 1, src: '/images/Twenty26/editorial-beauty.jpg', alt: 'Photo 1' },
   { id: 2, src: '/images/portfolio/photo2.jpg', alt: 'Photo 2' },
   { id: 3, src: '/images/portfolio/photo3.jpg', alt: 'Photo 3' },
   { id: 4, src: '/images/portfolio/photo4.jpg', alt: 'Photo 4' },
   { id: 5, src: '/images/portfolio/photo5.jpg', alt: 'Photo 5' },
-  { id: 6, src: '/images/portfolio/photo6.jpg', alt: 'Photo 6' },
+  { id: 6, src: '/images/Twenty26/beauty-queen.jpg', alt: 'Photo 6' },
   { id: 7, src: '/images/portfolio/photo7.jpg', alt: 'Photo 7' },
-  { id: 8, src: '/images/portfolio/photo8.jpg', alt: 'Photo 8' },
+  { id: 8, src: '/images/Twenty26/face-card.jpg', alt: 'Photo 8' },
   { id: 9, src: '/images/portfolio/photo9.jpg', alt: 'Photo 9' },
   { id: 10, src: '/images/portfolio/photo10.jpg', alt: 'Photo 10' },
 ];
