@@ -61,7 +61,7 @@ const Contacts = () => {
               <li><i className="fab fa-instagram"></i> @glambyrr</li>
             </ul>
             <img
-              src="/images/makeup-brushes.jpg"
+              src="/images/contact-section-image.jpg"
               alt="Makeup and brushes"
               className="bottom-img"
             />
