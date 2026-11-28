@@ -25,7 +25,7 @@ const services = [
   },
   {
     title: 'Special Occasions',
-    image: '/images/Twenty26/face-card.jpg',
+    image: '/images/Twenty26/face-card-01.jpg',
     feedback: '“A magical experience. Thank you for everything!”',
     rating: 5,
   },

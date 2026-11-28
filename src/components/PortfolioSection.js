@@ -11,7 +11,7 @@ const images = [
   { id: 5, src: '/images/Twenty26/beauty-queen.jpg', alt: 'Photo 5' },
   { id: 6, src: '/images/Twenty26/editorial-beauty.jpg', alt: 'Photo 6' },
   { id: 7, src: '/images/portfolio/photo7.jpg', alt: 'Photo 7' },
-  { id: 8, src: '/images/Twenty26/face-card.jpg', alt: 'Photo 8' },
+  { id: 8, src: '/images/Twenty26/face-card-01.jpg', alt: 'Photo 8' },
   { id: 9, src: '/images/portfolio/photo9.jpg', alt: 'Photo 9' },
   { id: 10, src: '/images/portfolio/photo10.jpg', alt: 'Photo 10' },
 ];
