@@ -7,7 +7,7 @@ import './ServicesSection.css';
 const services = [
   {
     title: 'Wedding',
-    image: '/images/wedding.jpg',
+    image: '/images/Twenty26/hero1-mobile.jpg',
     feedback: '“Absolutely stunning work on our special day!”',
     rating: 5,
   },
@@ -19,13 +19,13 @@ const services = [
   },
   {
     title: 'Editorial',
-    image: '/images/editorial.jpg',
+    image: '/images/Twenty26/editorial-beauty.jpg',
     feedback: '“Captured every detail perfectly. Very professional.”',
     rating: 5,
   },
   {
     title: 'Special Occasions',
-    image: '/images/special.jpg',
+    image: '/images/Twenty26/face-card.jpg',
     feedback: '“A magical experience. Thank you for everything!”',
     rating: 5,
   },
