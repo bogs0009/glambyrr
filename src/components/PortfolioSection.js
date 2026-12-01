@@ -12,7 +12,7 @@ const images = [
   { id: 6, src: '/images/Twenty26/editorial-beauty.jpg', alt: 'Photo 6' },
   { id: 7, src: '/images/Twenty26/Portfolio-05.jpg', alt: 'Photo 7' },
   { id: 8, src: '/images/Twenty26/face-card-01.jpg', alt: 'Photo 8' },
-  { id: 9, src: '/images/Twenty26/Portfolio-06.jpg', alt: 'Photo 9' },
+  { id: 9, src: '/images/Twenty26/Portfolio-06v2.jpg', alt: 'Photo 9' },
   { id: 10, src: '/images/portfolio/photo10.jpg', alt: 'Photo 10' },
 ];
 
