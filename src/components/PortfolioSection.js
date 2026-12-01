@@ -4,7 +4,7 @@ import { Element } from 'react-scroll';
 import { useNavigate } from 'react-router-dom';
 
 const images = [
-  { id: 1, src: '/images/portfolio/photo2.jpg', alt: 'Photo 1' },
+  { id: 1, src: '/images/Twenty26/Portfolio-04.jpg', alt: 'Photo 1' },
   { id: 2, src: '/images/Twenty26/Portfolio-01.jpg', alt: 'Photo 2' },
   { id: 3, src: '/images/portfolio/photo3.jpg', alt: 'Photo 3' },
   { id: 4, src: '/images/portfolio/photo4.jpg', alt: 'Photo 4' },
@@ -12,7 +12,7 @@ const images = [
   { id: 6, src: '/images/Twenty26/editorial-beauty.jpg', alt: 'Photo 6' },
   { id: 7, src: '/images/Twenty26/Portfolio-05.jpg', alt: 'Photo 7' },
   { id: 8, src: '/images/Twenty26/face-card-01.jpg', alt: 'Photo 8' },
-  { id: 9, src: '/images/Twenty26/Portfolio-04.jpg', alt: 'Photo 9' },
+  { id: 9, src: '/images/Twenty26/Portfolio-06.jpg', alt: 'Photo 9' },
   { id: 10, src: '/images/portfolio/photo10.jpg', alt: 'Photo 10' },
 ];
 
